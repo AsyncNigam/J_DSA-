@@ -49,7 +49,7 @@ class Solution {
         if(w1.charAt(i)==w2.charAt(j))return minDis(w1,w2,i-1,j-1,dp);
         else{
             int delete=1+minDis(w1,w2,i-1,j,dp);  // here deleting means we are proceeding to next index of i
-            int insert=1+minDis(w1,w2,i,j-1,dp);    // here inserting means we kept the i same j next means lets we have insertede and now +1
+            int insert=1+minDis(w1,w2,i,j-1,dp);    // here inserting means we kept the i same j next means lets we have inserted and now +1
             int replace=1+minDis(w1,w2,i-1,j-1,dp);     // here we replace means skip both 2 indices
             return dp[i][j]=Math.min(delete,Math.min(insert,replace));
         }

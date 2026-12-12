@@ -5,7 +5,7 @@ package DYNAMIC_PROGRAMMING_02;
 //here until matches lcs char add for a, then for b
 
 //https://leetcode.com/problems/shortest-common-supersequence/
-public class q12_shortest_common_subsequence_leetcode_string {
+public class q12_shortest_common_supersequence_leetcode_string {
     class Solution {
         public String shortestCommonSupersequence(String a, String b) {
             String lcs = Longest_common_subsequence(a, b);
